@@ -11421,11 +11421,11 @@ SIM-20261202-0004,2026-12-02 15:36:00,2026-12-03 14:01:48,Aprobado,Distribuidor,
 SIM-20261202-0005,2026-12-02 10:36:00,2026-12-03 08:06:00,Aprobado,Sucursal,Backoffice Norte,Completa,No corresponde,,,21.5
 SIM-20261202-0006,2026-12-02 08:18:00,2026-12-02 17:17:24,Aprobado,Distribuidor,Backoffice Centro,Completa,Pendiente,,,8.99
 SIM-20261202-0007,2026-12-02 10:53:00,2026-12-03 15:48:12,Aprobado,Sucursal,Backoffice Sur,Completa,Realizado,,,28.92
-SIM-20261202-0008,2026-12-02 19:56:00,,Pendiente contacto,Call Center,Backoffice Sur,Completa,Pendiente,,,
+SIM-20261202-0008,2026-12-02 19:56:00,2026-12-05 01:03:48,Rechazado,Call Center,Backoffice Sur,Completa,Pendiente,Documentación inválida,,53.13
 SIM-20261202-0009,2026-12-02 17:48:00,2026-12-03 17:54:00,Aprobado,Sucursal,Backoffice Centro,Completa,Pendiente,,,24.1
 SIM-20261203-0001,2026-12-03 11:34:00,2026-12-03 13:34:00,Aprobado,Web,Backoffice Norte,Completa,Realizado,,,2
 SIM-20261203-0002,2026-12-03 11:18:00,2026-12-04 06:16:48,Aprobado,App,Backoffice Norte,Completa,Pendiente,,,18.98
-SIM-20261203-0003,2026-12-03 18:38:00,,En análisis,Call Center,Backoffice Sur,No requerida,Realizado,,,
+SIM-20261203-0003,2026-12-03 18:38:00,2026-12-05 03:37:24,Aprobado,Call Center,Backoffice Sur,Completa,Realizado,,,32.99
 SIM-20261203-0004,2026-12-03 16:12:00,2026-12-04 00:19:48,Aprobado,Distribuidor,Backoffice Centro,Completa,No corresponde,,,8.13
 SIM-20261203-0005,2026-12-03 15:10:00,2026-12-04 05:33:24,Aprobado,Sucursal,Backoffice Centro,Completa,Pendiente,,,14.39
 SIM-20261203-0006,2026-12-03 08:27:00,2026-12-04 01:34:48,Rechazado,App,Backoffice Norte,Completa,Realizado,Datos inconsistentes,,17.13
@@ -11438,17 +11438,23 @@ SIM-20261203-0012,2026-12-03 13:28:00,2026-12-04 12:33:24,Aprobado,App,Backoffic
 SIM-20261203-0013,2026-12-03 11:25:00,2026-12-03 21:37:00,Aprobado,Web,Backoffice Norte,Completa,Realizado,,,10.2
 SIM-20261203-0014,2026-12-03 14:40:00,,Pendiente contacto,Web,Backoffice Centro,No requerida,Pendiente,,,
 SIM-20261203-0015,2026-12-03 10:23:00,2026-12-04 03:16:24,Aprobado,Call Center,Backoffice Norte,Completa,Pendiente,,,16.89
-SIM-20261204-0001,2026-12-04 13:34:00,,Pendiente documentación,Call Center,Backoffice Norte,Incompleta,No corresponde,,,
+SIM-20261204-0001,2026-12-04 13:34:00,2026-12-05 08:37:36,Aprobado,Call Center,Backoffice Norte,Completa,No corresponde,,,19.06
 SIM-20261204-0002,2026-12-04 14:41:00,,En análisis,Distribuidor,Backoffice Norte,Completa,Pendiente,,,
-SIM-20261204-0003,2026-12-04 19:17:00,,Pendiente documentación,Sucursal,Backoffice Norte,Incompleta,Pendiente,,,
-SIM-20261204-0004,2026-12-04 16:37:00,,Pendiente documentación,App,Backoffice Centro,Incompleta,No corresponde,,,
-SIM-20261204-0005,2026-12-04 14:43:00,,Pendiente documentación,Sucursal,Backoffice Centro,Incompleta,No corresponde,,,
+SIM-20261204-0003,2026-12-04 19:17:00,2026-12-05 12:36:48,Aprobado,Sucursal,Backoffice Norte,Completa,Pendiente,,,17.33
+SIM-20261204-0004,2026-12-04 16:37:00,2026-12-05 18:47:12,Aprobado,App,Backoffice Centro,Completa,No corresponde,,,26.17
+SIM-20261204-0005,2026-12-04 14:43:00,2026-12-05 11:59:12,Aprobado,Sucursal,Backoffice Centro,Completa,No corresponde,,,21.27
 SIM-20261204-0006,2026-12-04 18:08:00,2026-12-04 22:46:24,Aprobado,Sucursal,Backoffice Norte,Completa,Pendiente,,,4.64
 SIM-20261204-0007,2026-12-04 08:51:00,2026-12-05 00:03:36,Aprobado,Sucursal,Backoffice Sur,Completa,Pendiente,,,15.21
 SIM-20261204-0008,2026-12-04 08:49:00,2026-12-04 19:10:36,Rechazado,App,Backoffice Sur,Completa,Realizado,Línea no elegible,,10.36
-SIM-20261204-0009,2026-12-04 10:26:00,,En análisis,Call Center,Backoffice Centro,Incompleta,No corresponde,,,
-SIM-20261204-0010,2026-12-04 15:41:00,,En análisis,Web,Backoffice Centro,Incompleta,Realizado,,,
-SIM-20261204-0011,2026-12-04 12:28:00,,Pendiente contacto,Web,Backoffice Centro,No requerida,Pendiente,,,
+SIM-20261204-0009,2026-12-04 10:26:00,2026-12-05 06:14:36,Aprobado,Call Center,Backoffice Centro,Completa,No corresponde,,,19.81
+SIM-20261204-0010,2026-12-04 15:41:00,2026-12-05 10:03:12,Aprobado,Web,Backoffice Centro,Completa,Realizado,,,18.37
+SIM-20261204-0011,2026-12-04 12:28:00,2026-12-05 22:01:36,Aprobado,Web,Backoffice Centro,Completa,Realizado,,,33.56
 SIM-20261204-0012,2026-12-04 13:11:00,2026-12-04 17:23:36,Rechazado,Web,Backoffice Centro,Completa,Realizado,Deuda con operador actual,,4.21
-SIM-20261204-0013,2026-12-04 15:47:00,,Pendiente documentación,App,Backoffice Norte,Incompleta,No corresponde,,,
+SIM-20261204-0013,2026-12-04 15:47:00,2026-12-05 01:31:24,Aprobado,App,Backoffice Norte,Completa,No corresponde,,,9.74
 SIM-20261204-0014,2026-12-04 19:44:00,,Pendiente documentación,Call Center,Backoffice Norte,Incompleta,No corresponde,,,
+SIM-20261205-0001,2026-12-05 20:14:00,,Pendiente contacto,Call Center,Backoffice Norte,No requerida,Pendiente,,,
+SIM-20261205-0002,2026-12-05 20:26:00,,Pendiente contacto,Distribuidor,Backoffice Centro,Completa,Pendiente,,,
+SIM-20261205-0003,2026-12-05 10:05:00,,Pendiente documentación,Sucursal,Backoffice Norte,Incompleta,No corresponde,,,
+SIM-20261205-0004,2026-12-05 19:33:00,,Pendiente contacto,Call Center,Backoffice Norte,No requerida,Pendiente,,,
+SIM-20261205-0005,2026-12-05 20:34:00,2026-12-05 23:12:24,Rechazado,Call Center,Backoffice Sur,Completa,Pendiente,Documentación inválida,,2.64
+SIM-20261205-0006,2026-12-05 19:18:00,,Pendiente documentación,Distribuidor,Backoffice Sur,Incompleta,Realizado,,,
